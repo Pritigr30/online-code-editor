@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Online Code Editor</title>
+
+  <!-- Google Fonts -->
+  <link href="https://fonts.googleapis.com/css2?family=Fira+Code&display=swap" rel="stylesheet">
+
+  <!-- Boxicons -->
+  <link href='https://unpkg.com/boxicons@2.1.4/css/boxicons.min.css' rel='stylesheet'>
+
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <h1>💻 Online Code Editor</h1>
+
+  <!-- Dark/Light Mode Button -->
+  <button id="theme-toggle">🌙 Dark Mode</button>
+
+  <div class="editor-container">
+
+    <div class="code-box">
+      <h3><i class='bx bxl-html5'></i> HTML</h3>
+      <textarea id="html-code" placeholder="Write HTML code here..."></textarea>
+    </div>
+
+    <div class="code-box">
+      <h3><i class='bx bxl-css3'></i> CSS</h3>
+      <textarea id="css-code" placeholder="Write CSS code here..."></textarea>
+    </div>
+
+    <div class="code-box">
+      <h3><i class='bx bxl-javascript'></i> JavaScript</h3>
+      <textarea id="js-code" placeholder="Write JavaScript code here..."></textarea>
+    </div>
+
+  </div>
+
+  <button id="run-btn">▶ Run Code</button>
+
+  <h2>🔍 Live Output:</h2>
+  <iframe id="output"></iframe>
+
+  <script src="script.js"></script>
+</body>
+</html>
